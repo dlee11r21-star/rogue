@@ -19,7 +19,7 @@
     "@langchain/core": "^0.3.65",
     "@langchain/langgraph": "^0.3.10",
     "@langchain/openai": "^0.6.2",
-    "express": "^5.1.0",
+    "express": "^5.2.0",
     "uuid": "^11.1.0",
     "zod": "^4.0.5"
   },
