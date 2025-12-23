@@ -12,14 +12,14 @@ importers:
         specifier: ^0.2.4
         version: 0.2.4
       '@langchain/core':
-        specifier: ^0.3.65
-        version: 0.3.65(openai@5.10.1(zod@4.0.5))
+        specifier: ^0.3.80
+        version: 0.3.80(openai@5.10.1(zod@4.0.5))
       '@langchain/langgraph':
         specifier: ^0.3.10
-        version: 0.3.10(@langchain/core@0.3.65(openai@5.10.1(zod@4.0.5)))(zod-to-json-schema@3.24.6(zod@4.0.5))
+        version: 0.3.10(@langchain/core@0.3.80(openai@5.10.1(zod@4.0.5)))(zod-to-json-schema@3.25.0(zod@4.0.5))
       '@langchain/openai':
         specifier: ^0.6.2
-        version: 0.6.2(@langchain/core@0.3.65(openai@5.10.1(zod@4.0.5)))
+        version: 0.6.2(@langchain/core@0.3.80(openai@5.10.1(zod@4.0.5)))
       express:
         specifier: ^5.1.0
         version: 5.1.0
@@ -63,8 +63,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.9':
     resolution: {integrity: sha512-3Belt6tdc8bPgAtbcmdtNJlirVoTmEb5e2gC94PnkwEW9jI6CAHUeoG85tjWP5WquqfavoMtMwiG4P926ZKKuQ==}
 
-  '@langchain/core@0.3.65':
-    resolution: {integrity: sha512-+XFh5o8uOzQMk8RMHsbsUXwBKqP0vWK6288pHbyogoI9BtC0yH+tlSje9Lk3md6J69VtbaImyLZ078uRauc3Dg==}
+  '@langchain/core@0.3.80':
+    resolution: {integrity: sha512-vcJDV2vk1AlCwSh3aBm/urQ1ZrlXFFBocv11bz/NBUfLWD5/UDNMzwPdaAd2dKvNmTWa9FM2lirLU3+JCf4cRA==}
     engines: {node: '>=18'}
 
   '@langchain/langgraph-checkpoint@0.0.18':
@@ -235,8 +235,8 @@ packages:
   color-name@1.1.4:
     resolution: {integrity: sha512-dOy+3AuW3a2wNbZHIuMZpTcgjGuLU/uBL/ubcZF9OXbDo8ff4O8yVp5Bf0efS8uEoYo5q4Fx7dY9OgQGXgAsQA==}
 
-  console-table-printer@2.14.6:
-    resolution: {integrity: sha512-MCBl5HNVaFuuHW6FGbL/4fB7N/ormCy+tQ+sxTrF6QtSbSNETvPuOVbkJBhzDgYhvjWGrTma4eYJa37ZuoQsPw==}
+  console-table-printer@2.15.0:
+    resolution: {integrity: sha512-SrhBq4hYVjLCkBVOWaTzceJalvn5K1Zq5aQA6wXC/cYjI3frKWNPEMK3sZsJfNNQApvCQmgBcc13ZKmFj8qExw==}
 
   content-disposition@0.5.4:
     resolution: {integrity: sha512-FveZTNuGw04cxlAiWbzi6zTAL/lhehaWbTtgluJh4/E95DqMwTmha3KZN1aAWA8cFIhHzMZUvLevkw5Rqk+tSQ==}
@@ -418,8 +418,11 @@ packages:
   js-tiktoken@1.0.20:
     resolution: {integrity: sha512-Xlaqhhs8VfCd6Sh7a1cFkZHQbYTLCwVJJWiHVxBYzLPxW0XsoxBy1hitmjkdIjD3Aon5BXLHFwU5O8WUx6HH+A==}
 
-  langsmith@0.3.46:
-    resolution: {integrity: sha512-Hhi4/cMjhWIGpu0DW5eQrXBbeeKQWPYYQyJCYzhFjod+xinMry4i8QR0gxrrgjGOgfMuU6nyK79YqjGTEPVbDA==}
+  js-tiktoken@1.0.21:
+    resolution: {integrity: sha512-biOj/6M5qdgx5TKjDnFT1ymSpM5tbd3ylwDtrQvFQSu0Z7bBYko2dF+W/aUkXUPuk6IVpRxk/3Q2sHOzGlS36g==}
+
+  langsmith@0.3.87:
+    resolution: {integrity: sha512-XXR1+9INH8YX96FKWc5tie0QixWz6tOqAsAKfcJyPkE0xPep+NDz0IQLR32q4bn10QK3LqD2HN6T3n6z1YLW7Q==}
     peerDependencies:
       '@opentelemetry/api': '*'
       '@opentelemetry/exporter-trace-otlp-proto': '*'
@@ -592,8 +595,8 @@ packages:
   safer-buffer@2.1.2:
     resolution: {integrity: sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==}
 
-  semver@7.7.2:
-    resolution: {integrity: sha512-RF0Fw+rO5AMf9MAyaRXI4AV0Ulj5lMHqVxxdSgiVbixSCXoEmmX/jk0CuJw4+3SqroYO9VoUh+HcuJivvtJemA==}
+  semver@7.7.3:
+    resolution: {integrity: sha512-SdsKMrI9TdgjdweUSR9MweHA4EJ8YxHn8DFaDisvhVlUOe4BF1tLD7GAj0lIqWVl+dPb/rExr0Btby5loQm20Q==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -711,10 +714,10 @@ packages:
     resolution: {integrity: sha512-Ux4ygGWsu2c7isFWe8Yu1YluJmqVhxqK2cLXNQA5AcC3QfbGNpM7fu0Y8b/z16pXLnFxZYvWhd3fhBY9DLmC6Q==}
     engines: {node: '>=6'}
 
-  zod-to-json-schema@3.24.6:
-    resolution: {integrity: sha512-h/z3PKvcTcTetyjl1fkj79MHNEjm+HpD6NXheWjzOekY7kV+lwDYnHw+ivHkijnCSMz1yJaWBD9vu/Fcmk+vEg==}
+  zod-to-json-schema@3.25.0:
+    resolution: {integrity: sha512-HvWtU2UG41LALjajJrML6uQejQhNJx+JBO9IflpSja4R03iNWfKXrj6W2h7ljuLyc1nKS+9yDyL/9tD1U/yBnQ==}
     peerDependencies:
-      zod: ^3.24.1
+      zod: ^3.25 || ^4
 
   zod@3.25.76:
     resolution: {integrity: sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==}
@@ -750,56 +753,56 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.5.4
 
-  '@langchain/core@0.3.65(openai@5.10.1(zod@4.0.5))':
+  '@langchain/core@0.3.80(openai@5.10.1(zod@4.0.5))':
     dependencies:
       '@cfworker/json-schema': 4.1.1
       ansi-styles: 5.2.0
       camelcase: 6.3.0
       decamelize: 1.2.0
-      js-tiktoken: 1.0.20
-      langsmith: 0.3.46(openai@5.10.1(zod@4.0.5))
+      js-tiktoken: 1.0.21
+      langsmith: 0.3.87(openai@5.10.1(zod@4.0.5))
       mustache: 4.2.0
       p-queue: 6.6.2
       p-retry: 4.6.2
       uuid: 10.0.0
       zod: 3.25.76
-      zod-to-json-schema: 3.24.6(zod@3.25.76)
+      zod-to-json-schema: 3.25.0(zod@3.25.76)
     transitivePeerDependencies:
       - '@opentelemetry/api'
       - '@opentelemetry/exporter-trace-otlp-proto'
       - '@opentelemetry/sdk-trace-base'
       - openai
 
-  '@langchain/langgraph-checkpoint@0.0.18(@langchain/core@0.3.65(openai@5.10.1(zod@4.0.5)))':
+  '@langchain/langgraph-checkpoint@0.0.18(@langchain/core@0.3.80(openai@5.10.1(zod@4.0.5)))':
     dependencies:
-      '@langchain/core': 0.3.65(openai@5.10.1(zod@4.0.5))
+      '@langchain/core': 0.3.80(openai@5.10.1(zod@4.0.5))
       uuid: 10.0.0
 
-  '@langchain/langgraph-sdk@0.0.99(@langchain/core@0.3.65(openai@5.10.1(zod@4.0.5)))':
+  '@langchain/langgraph-sdk@0.0.99(@langchain/core@0.3.80(openai@5.10.1(zod@4.0.5)))':
     dependencies:
       '@types/json-schema': 7.0.15
       p-queue: 6.6.2
       p-retry: 4.6.2
       uuid: 9.0.1
     optionalDependencies:
-      '@langchain/core': 0.3.65(openai@5.10.1(zod@4.0.5))
+      '@langchain/core': 0.3.80(openai@5.10.1(zod@4.0.5))
 
-  '@langchain/langgraph@0.3.10(@langchain/core@0.3.65(openai@5.10.1(zod@4.0.5)))(zod-to-json-schema@3.24.6(zod@4.0.5))':
+  '@langchain/langgraph@0.3.10(@langchain/core@0.3.80(openai@5.10.1(zod@4.0.5)))(zod-to-json-schema@3.25.0(zod@4.0.5))':
     dependencies:
-      '@langchain/core': 0.3.65(openai@5.10.1(zod@4.0.5))
-      '@langchain/langgraph-checkpoint': 0.0.18(@langchain/core@0.3.65(openai@5.10.1(zod@4.0.5)))
-      '@langchain/langgraph-sdk': 0.0.99(@langchain/core@0.3.65(openai@5.10.1(zod@4.0.5)))
+      '@langchain/core': 0.3.80(openai@5.10.1(zod@4.0.5))
+      '@langchain/langgraph-checkpoint': 0.0.18(@langchain/core@0.3.80(openai@5.10.1(zod@4.0.5)))
+      '@langchain/langgraph-sdk': 0.0.99(@langchain/core@0.3.80(openai@5.10.1(zod@4.0.5)))
       uuid: 10.0.0
       zod: 3.25.76
     optionalDependencies:
-      zod-to-json-schema: 3.24.6(zod@4.0.5)
+      zod-to-json-schema: 3.25.0(zod@4.0.5)
     transitivePeerDependencies:
       - react
       - react-dom
 
-  '@langchain/openai@0.6.2(@langchain/core@0.3.65(openai@5.10.1(zod@4.0.5)))':
+  '@langchain/openai@0.6.2(@langchain/core@0.3.80(openai@5.10.1(zod@4.0.5)))':
     dependencies:
-      '@langchain/core': 0.3.65(openai@5.10.1(zod@4.0.5))
+      '@langchain/core': 0.3.80(openai@5.10.1(zod@4.0.5))
       js-tiktoken: 1.0.20
       openai: 5.10.1(zod@3.25.76)
       zod: 3.25.76
@@ -967,7 +970,7 @@ snapshots:
 
   color-name@1.1.4: {}
 
-  console-table-printer@2.14.6:
+  console-table-printer@2.15.0:
     dependencies:
       simple-wcswidth: 1.1.2
 
@@ -1189,14 +1192,17 @@ snapshots:
     dependencies:
       base64-js: 1.5.1
 
-  langsmith@0.3.46(openai@5.10.1(zod@4.0.5)):
+  js-tiktoken@1.0.21:
+    dependencies:
+      base64-js: 1.5.1
+
+  langsmith@0.3.87(openai@5.10.1(zod@4.0.5)):
     dependencies:
       '@types/uuid': 10.0.0
       chalk: 4.1.2
-      console-table-printer: 2.14.6
+      console-table-printer: 2.15.0
       p-queue: 6.6.2
-      p-retry: 4.6.2
-      semver: 7.7.2
+      semver: 7.7.3
       uuid: 10.0.0
     optionalDependencies:
       openai: 5.10.1(zod@4.0.5)
@@ -1327,7 +1333,7 @@ snapshots:
 
   safer-buffer@2.1.2: {}
 
-  semver@7.7.2: {}
+  semver@7.7.3: {}
 
   send@0.19.0:
     dependencies:
@@ -1472,11 +1478,11 @@ snapshots:
 
   yn@3.1.1: {}
 
-  zod-to-json-schema@3.24.6(zod@3.25.76):
+  zod-to-json-schema@3.25.0(zod@3.25.76):
     dependencies:
       zod: 3.25.76
 
-  zod-to-json-schema@3.24.6(zod@4.0.5):
+  zod-to-json-schema@3.25.0(zod@4.0.5):
     dependencies:
       zod: 4.0.5
     optional: true
